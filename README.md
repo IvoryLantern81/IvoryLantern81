@@ -1,16 +1,23 @@
-## Hi there 👋
+# Morning, I'm IvoryLantern81 ⚡
 
-<!--
-**IvoryLantern81/IvoryLantern81** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Web developer · Exploring compilers and runtimes
 
-Here are some ideas to get you started:
+> Hey, I'm a computer science student. Building things with Java. Speaks Russian & Finnish. Enjoys anime.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Away from the keyboard
+
+- Loves hot sauce and language learning
+- A firm believer in good documentation
+
+### Fun fact
+
+- ⚡ I read changelogs for fun.
+
+### Daily drivers
+
+- C++, Python & Flask, Go, PHP, Elixir, Julia, Dart
+
+### Quick intro
+
+- 🎯 Interested in debugging and distributed systems
+- 🔭 Currently building a tool that scratches my own itch
